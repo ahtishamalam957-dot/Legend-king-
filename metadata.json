@@ -1,0 +1,6 @@
+{
+  "name": "Gaming Device Optimizer",
+  "description": "A system performance optimizer for mobile gamers. Free up RAM, monitor temperature, check ping latency, and launch games safely under optimal hardware conditions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
